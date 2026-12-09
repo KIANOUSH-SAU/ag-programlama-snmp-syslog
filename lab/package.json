@@ -1,0 +1,8 @@
+{
+  "name": "ag-programlama-lab",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "net-snmp": "3.29.3"
+  }
+}
